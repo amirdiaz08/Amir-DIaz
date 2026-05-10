@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día Mamá | De tu hijo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primario: #1a2a6c; /* Azul Marino */
+            --dorado: #b89550;
+            --fondo: #f4f4f4;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--fondo);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(26, 42, 108, 0.8), rgba(26, 42, 108, 0.8)), 
+                        url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1470') no-repeat center center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1.2s forwards;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--dorado);
+            opacity: 0;
+            animation: fadeIn 1.2s 0.5s forwards;
+        }
+
+        /* --- Sección de Mensaje y Foto --- */
+        .contenido {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeIn 1s 1s forwards;
+        }
+
+        .texto-mensaje {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .texto-mensaje h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primario);
+            border-bottom: 2px solid var(--dorado);
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .foto-hijo {
+            flex: 1;
+            min-width: 300px;
+            position: relative;
+        }
+
+        .foto-hijo img {
+            width: 100%;
+            border-radius: 5px;
+            filter: grayscale(20%);
+            transition: 0.5s;
+        }
+
+        .foto-hijo:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.02);
+        }
+
+        /* --- Galería de Recuerdos --- */
+        .galeria-recuerdos {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .grid-item {
+            height: 350px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+            transition: 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .grid-item .overlay {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background: rgba(26, 42, 108, 0.7);
+            color: white;
+            padding: 15px;
+            transform: translateY(100%);
+            transition: 0.3s;
+        }
+
+        .grid-item:hover .overlay {
+            transform: translateY(0);
+        }
+
+        /* --- Animaciones --- */
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--primario);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.8rem;
+        }
+
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <p>Gracias por todo</p>
+        <h1>Feliz Día, Mamá</h1>
+    </section>
+
+    <div class="contenido">
+        <div class="texto-mensaje">
+            <h2>De tu hijo</h2>
+            <p>Mamá, quería tomarme un momento para agradecerte por ser la mujer de mi vida. Tu fuerza y tu guía me han convertido en el hombre que soy hoy.</p>
+            <p>Aunque no siempre lo diga, valoro cada sacrificio y cada consejo. Este pequeño detalle es para ti con mucho amor.</p>
+            <p>Siempre estaré agradecido por todo lo que hiciste por mi, casi toda mi vida a tu lado, la distancia no es un obstaculo para que veas lo mucho que te amo</p>
+            <p style="font-family: 'Playfair Display'; font-style: italic; font-size: 1.5rem; margin-top: 30px;">Eres la mejor, Madrecita hermosa</p>
+        </div>
+        <div class="foto-hijo">
+            <img src="https://images.unsplash.com/photo-1542044896530-05d85be9b11a?q=80&w=500" alt="Nosotros">
+        </div>
+    </div>
+
+    <section class="galeria-recuerdos">
+        <h2 style="font-family: 'Playfair Display'; font-size: 2.5rem;">Nuestros Momentos</h2>
+        <div class="grid">
+            <div class="grid-item" style="background-image: url('imagenes/foto2.jpeg');">
+                <div class="overlay">Recuerdo de infancia</div>
+            </div>
+            <div class="grid-item" style="background-image: url('imagenes/foto3.jpeg');">
+                <div class="overlay">Siempre juntos</div>
+            </div>
+            <div class="grid-item" style="background-image: url('imagenes/foto1.jpeg');">
+                <div class="overlay">Tu apoyo incondicional</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Hecho por tu hijo Amir
+    </footer>
+
+</body>
+</html>
